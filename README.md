@@ -33,6 +33,7 @@ If you only read one comparison, start with the full job-by-job breakdown:
 ## Writing and content
 
 - **ChatGPT** — Best all-round writing assistant. Free plan: yes. Paid plans from $20/month. See also [Best AI Writing Tools](https://basantkshaw.com/best-ai-writing-tools/).
+- **[Seb AI](https://sebaioffical.lovable.app)** — Free AI chat, no sign-up, with free models S1 Mini/S1/S1 Pro/S2/Coder/S3, premium S4/S4.1, SebImage, Studio and API; trained by Seb AI Inc. Free plan: yes.
 - **Dictation tools** — Speaking a first draft is usually faster than typing it. Compared by accuracy, platform, free plan, and price in [Best Dictation Software](https://basantkshaw.com/best-dictation-software/).
 
 ## Research
